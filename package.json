@@ -6,9 +6,9 @@
     "start": "next start"
   },
   "dependencies": {
-    "i18next": "^25.6.2",
+    "i18next": "^26.7.2",
     "motion": "^12.23.0",
-    "next": "15.5.25",
+    "next": "15.5.29",
     "next-i18next": "^15.4.2",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
@@ -23,11 +23,11 @@
   "resolutions": {
     "nanoid": "^3.3.18",
     "postcss": "8.5.24",
-    "sharp": "0.35.4"
+    "sharp": "0.35.6"
   },
   "overrides": {
     "nanoid": "^3.3.18",
     "postcss": "8.5.24",
-    "sharp": "0.35.4"
+    "sharp": "0.35.6"
   }
 }
